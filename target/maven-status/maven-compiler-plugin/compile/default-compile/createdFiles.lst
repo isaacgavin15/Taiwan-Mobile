@@ -1,0 +1,13 @@
+com\example\authsystem\service\AuthService.class
+com\example\authsystem\repository\InMemoryUserRepository.class
+com\example\authsystem\exception\InvalidCredentialsException.class
+com\example\authsystem\exception\UserNotFoundException.class
+com\example\authsystem\AuthSystemApplication.class
+com\example\authsystem\exception\GlobalExceptionHandler.class
+com\example\authsystem\model\UserAccount.class
+com\example\authsystem\dto\ApiMessageResponse.class
+com\example\authsystem\dto\AuthRequest.class
+com\example\authsystem\exception\DuplicateEmailException.class
+com\example\authsystem\config\SecurityConfig.class
+com\example\authsystem\controller\AuthController.class
+com\example\authsystem\exception\ErrorResponse.class

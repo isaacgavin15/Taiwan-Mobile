@@ -1,0 +1,13 @@
+C:\Users\isaac.gc\Desktop\Testing\VibeCode\src\main\java\com\example\authsystem\dto\ApiMessageResponse.java
+C:\Users\isaac.gc\Desktop\Testing\VibeCode\src\main\java\com\example\authsystem\exception\InvalidCredentialsException.java
+C:\Users\isaac.gc\Desktop\Testing\VibeCode\src\main\java\com\example\authsystem\exception\UserNotFoundException.java
+C:\Users\isaac.gc\Desktop\Testing\VibeCode\src\main\java\com\example\authsystem\service\AuthService.java
+C:\Users\isaac.gc\Desktop\Testing\VibeCode\src\main\java\com\example\authsystem\repository\InMemoryUserRepository.java
+C:\Users\isaac.gc\Desktop\Testing\VibeCode\src\main\java\com\example\authsystem\exception\GlobalExceptionHandler.java
+C:\Users\isaac.gc\Desktop\Testing\VibeCode\src\main\java\com\example\authsystem\model\UserAccount.java
+C:\Users\isaac.gc\Desktop\Testing\VibeCode\src\main\java\com\example\authsystem\exception\DuplicateEmailException.java
+C:\Users\isaac.gc\Desktop\Testing\VibeCode\src\main\java\com\example\authsystem\AuthSystemApplication.java
+C:\Users\isaac.gc\Desktop\Testing\VibeCode\src\main\java\com\example\authsystem\controller\AuthController.java
+C:\Users\isaac.gc\Desktop\Testing\VibeCode\src\main\java\com\example\authsystem\dto\AuthRequest.java
+C:\Users\isaac.gc\Desktop\Testing\VibeCode\src\main\java\com\example\authsystem\exception\ErrorResponse.java
+C:\Users\isaac.gc\Desktop\Testing\VibeCode\src\main\java\com\example\authsystem\config\SecurityConfig.java
